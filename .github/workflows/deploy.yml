@@ -1,0 +1,82 @@
+# CI/CD — Alexandre Martel portfolio CV
+# Déploiement automatique sur GitHub Pages à chaque push sur main.
+# Pipeline: lint HTML → valider les liens → déployer.
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Autorise le workflow à écrire dans le repo (nécessaire pour gh-pages)
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Un seul déploiement à la fois — les pushes rapides annulent le précédent
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # ── Job 1 : Qualité ────────────────────────────────────────────────────
+  quality:
+    name: HTML Lint & Link Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install lint tools
+        run: npm install -g htmlhint
+
+      # Valide la syntaxe HTML (balises fermées, attributs requis, etc.)
+      - name: Lint HTML
+        run: htmlhint index.html --config .htmlhintrc
+
+      # Vérifie que les liens internes pointent vers des fichiers qui existent
+      - name: Check internal assets exist
+        run: |
+          for file in style.css main.js; do
+            [ -f "$file" ] && echo "✓ $file" || (echo "✗ $file missing" && exit 1)
+          done
+
+  # ── Job 2 : Déploiement ────────────────────────────────────────────────
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: quality                 # Ne déploie QUE si le lint passe
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'   # Uniquement sur main, pas les PRs
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Prépare l'artefact Pages (répertoire courant = site statique)
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'     # on déploie la racine du repo
+
+      # Déploiement effectif — GitHub rend le site disponible sous
+      # https://<username>.github.io/<repo>/
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
