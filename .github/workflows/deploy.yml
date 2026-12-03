@@ -43,7 +43,7 @@ jobs:
       # Vérifie que les liens internes pointent vers des fichiers qui existent
       - name: Check internal assets exist
         run: |
-          for file in style.css main.js; do
+          for file in style.css main.js ask.js ask/bench.json ask/results.json Alexandre-Martel-CV.pdf og.png; do
             [ -f "$file" ] && echo "✓ $file" || (echo "✗ $file missing" && exit 1)
           done
 

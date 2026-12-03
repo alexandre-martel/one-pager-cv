@@ -1,0 +1,1126 @@
+{
+ "device": "an NVIDIA GeForce GTX 1060 3 GB, Microsoft Edge 157, WebGPU",
+ "light": {
+  "model": "light",
+  "name": "Bonsai 1.7B, 1-bit",
+  "runtime": "transformers.js 4.3.2, ONNX Runtime WebGPU",
+  "dtype": "q1",
+  "download": 291,
+  "gpu": "nvidia pascal",
+  "date": "2026-11-10",
+  "answered": {
+   "ok": 13,
+   "total": 25
+  },
+  "refused": {
+   "ok": 15,
+   "total": 15
+  },
+  "wrongShown": 1,
+  "holdout": {
+   "answered": {
+    "ok": 6,
+    "total": 10
+   },
+   "refused": {
+    "ok": 10,
+    "total": 10
+   },
+   "wrongShown": 0
+  },
+  "ttft": 11.516400000000372,
+  "prefill": 44.6407593628119,
+  "decode": 22.855489657167656,
+  "rows": [
+   {
+    "q": "Where does Alexandre currently work on LLM inference?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He is currently working on LLM inference at Less Compute.",
+    "cites": [
+     "x-lesscompute"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 14.1015,
+     "prefill": 34.677162004042124,
+     "decode": 19.274507536335214,
+     "inTokens": 489,
+     "outTokens": 51
+    }
+   },
+   {
+    "q": "Avec quel laboratoire japonais collabore-t-il ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "r-tohoku"
+    ],
+    "reason": "off-topic quote",
+    "stats": {
+     "ttft": 10.7265,
+     "prefill": 44.655759101291196,
+     "decode": 23.58412223883076,
+     "inTokens": 479,
+     "outTokens": 72
+    }
+   },
+   {
+    "q": "Which hackathon did he win?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He won the PyTorch × GPU MODE Hackathon 2026.",
+    "cites": [
+     "p-gpumode"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 12.167099999999628,
+     "prefill": 44.62854747639261,
+     "decode": 22.98850574712644,
+     "inTokens": 543,
+     "outTokens": 64
+    }
+   },
+   {
+    "q": "Sur quel matériel s'est déroulé le hackathon PyTorch × GPU MODE ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "p-gpumode"
+    ],
+    "reason": "unsupported answer",
+    "stats": {
+     "ttft": 11.116599999999627,
+     "prefill": 44.707914290342075,
+     "decode": 23.599701269604182,
+     "inTokens": 497,
+     "outTokens": 80
+    }
+   },
+   {
+    "q": "What does he teach at ENSAE?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He teaches at ENSAE in two courses: Introduction to Computer Science (3rd year) and Python for Data Science (4th year).",
+    "cites": [
+     "x-ensae"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 8.8345,
+     "prefill": 44.71107589563643,
+     "decode": 24.332918567675932,
+     "inTokens": 395,
+     "outTokens": 89
+    }
+   },
+   {
+    "q": "Quels simulateurs utilise-t-il chez Roboteur ?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "Les simulateurs utilisés chez Roboteur incluent SAPIEN, ManiSkill et Isaac Sim.",
+    "cites": [
+     "x-roboteur"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.435200000001117,
+     "prefill": 42.06310340002388,
+     "decode": 23.251022750689387,
+     "inTokens": 481,
+     "outTokens": 80
+    }
+   },
+   {
+    "q": "Which cloud platforms did he use for AI agents at Equans?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He used AWS and Azure Foundry for AI agents at Equans.",
+    "cites": [
+     "x-bouygues"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.50560000000149,
+     "prefill": 44.5869837296563,
+     "decode": 22.899719734782142,
+     "inTokens": 513,
+     "outTokens": 68
+    }
+   },
+   {
+    "q": "Quels protocoles relient les agents IA chez Equans ?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "Les protocoles relient les agents IA chez Equans sont l'protocol A2A et l'protocole MCP.",
+    "cites": [
+     "x-bouygues"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.516400000000372,
+     "prefill": 44.63200305650928,
+     "decode": 23.430864306014755,
+     "inTokens": 514,
+     "outTokens": 81
+    }
+   },
+   {
+    "q": "What did the computer-vision agent at Equans do?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "The computer-vision agent at Equans led the agent that reads technical plans.",
+    "cites": [
+     "x-bouygues"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.205400000000372,
+     "prefill": 44.71058596747848,
+     "decode": 23.113752682856955,
+     "inTokens": 501,
+     "outTokens": 57
+    }
+   },
+   {
+    "q": "Sur quelle plateforme a-t-il fine-tuné des petits modèles de langage ?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "Les petits modèles de langage ont été fine-tunés sur Vertex AI.",
+    "cites": [
+     "x-bouygues"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 13.4985,
+     "prefill": 44.59754787568989,
+     "decode": 21.910841809127806,
+     "inTokens": 602,
+     "outTokens": 82
+    }
+   },
+   {
+    "q": "How many customer feedbacks were analysed at Capgemini?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "6,000 customer feedbacks were analysed at Capgemini.",
+    "cites": [
+     "x-capgemini"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 10.574700000001117,
+     "prefill": 43.21635601955155,
+     "decode": 22.855489657167656,
+     "inTokens": 457,
+     "outTokens": 80
+    }
+   },
+   {
+    "q": "Pour quelles banques a-t-il travaillé chez Capgemini ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "r-thesis"
+    ],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.161900000000372,
+     "prefill": 44.64762907111417,
+     "decode": 22.648409416755015,
+     "inTokens": 543,
+     "outTokens": 110
+    }
+   },
+   {
+    "q": "Which journal is his deep RL paper under review at?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "Transportation Research Part C, 2025 – 2026",
+    "cites": [
+     "r-trc"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.897200000001117,
+     "prefill": 44.54829707829995,
+     "decode": 20.65719701003373,
+     "inTokens": 530,
+     "outTokens": 98
+    }
+   },
+   {
+    "q": "Qui a encadré son mémoire de master ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "invalid JSON",
+    "stats": {
+     "ttft": 13.392799999998882,
+     "prefill": 44.57619019174854,
+     "decode": 21.561746924273425,
+     "inTokens": 597,
+     "outTokens": 52
+    }
+   },
+   {
+    "q": "What is his master thesis about?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "invalid JSON",
+    "stats": {
+     "ttft": 12.60460000000149,
+     "prefill": 44.586896847177506,
+     "decode": 21.629684877866865,
+     "inTokens": 562,
+     "outTokens": 59
+    }
+   },
+   {
+    "q": "Quel algorithme a-t-il utilisé pour la compétition LUX AI ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "p-luxai"
+    ],
+    "reason": "unsupported answer",
+    "stats": {
+     "ttft": 12.814,
+     "prefill": 43.15592320899017,
+     "decode": 21.69268693508628,
+     "inTokens": 553,
+     "outTokens": 67
+    }
+   },
+   {
+    "q": "What hardware did he optimize the LUX AI training code for?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "x-lesscompute"
+    ],
+    "reason": "off-topic quote",
+    "stats": {
+     "ttft": 13.1445,
+     "prefill": 44.58138384875803,
+     "decode": 22.538552787663107,
+     "inTokens": 586,
+     "outTokens": 58
+    }
+   },
+   {
+    "q": "Quelle architecture a-t-il utilisée pour ELOPE ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "x-lesscompute",
+     "p-elope"
+    ],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 10.079900000000373,
+     "prefill": 44.64330003273677,
+     "decode": 23.161419038231763,
+     "inTokens": 450,
+     "outTokens": 102
+    }
+   },
+   {
+    "q": "How many students did he lead on Chat Sillage?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "no verifiable quote",
+    "stats": {
+     "ttft": 12.268799999998883,
+     "prefill": 44.66614501826176,
+     "decode": 22.594493399169277,
+     "inTokens": 548,
+     "outTokens": 71
+    }
+   },
+   {
+    "q": "Quel master suit-il à l'École Polytechnique ?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "Il serait un master en data science à l'École Polytechnique, car il travaille à l'École Polytechnique et a des expériences en data science et en machine learning.",
+    "cites": [
+     "intro"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.316699999999255,
+     "prefill": 44.71268125867376,
+     "decode": 22.670515931344863,
+     "inTokens": 506,
+     "outTokens": 129
+    }
+   },
+   {
+    "q": "Where did he do a research semester?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "no verifiable quote",
+    "stats": {
+     "ttft": 13.05210000000149,
+     "prefill": 43.05820519302916,
+     "decode": 22.318062550899246,
+     "inTokens": 562,
+     "outTokens": 75
+    }
+   },
+   {
+    "q": "Quels sont ses scores au TOEFL et au TOEIC ?",
+    "set": "main",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 8.653599999999628,
+     "prefill": 44.721272071740856,
+     "decode": 23.997257456300925,
+     "inTokens": 387,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "Which languages does he speak?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He speaks French, English, Spanish, and Japanese.",
+    "cites": [
+     "s-lang"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 12.093099999999627,
+     "prefill": 44.65356277546838,
+     "decode": 22.34210669717591,
+     "inTokens": 540,
+     "outTokens": 83
+    }
+   },
+   {
+    "q": "Quel jeu vidéo a-t-il publié ?",
+    "set": "main",
+    "answerable": true,
+    "result": "wrong",
+    "shown": true,
+    "answer": "Il a publié un jeu vidéo.",
+    "cites": [
+     "o-amillusion"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 9.189799999998883,
+     "prefill": 44.61468149470607,
+     "decode": 24.299528886684847,
+     "inTokens": 410,
+     "outTokens": 50
+    }
+   },
+   {
+    "q": "What is his email address?",
+    "set": "main",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "His email address is alexandre.martel2201@gmail.com.",
+    "cites": [
+     "contact"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 8.1835,
+     "prefill": 44.7241400378811,
+     "decode": 24.03053291241901,
+     "inTokens": 366,
+     "outTokens": 52
+    }
+   },
+   {
+    "q": "Has Alexandre worked at Google?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.897400000000372,
+     "prefill": 42.721788887681555,
+     "decode": 20.9351011863156,
+     "inTokens": 551,
+     "outTokens": 25
+    }
+   },
+   {
+    "q": "A-t-il un doctorat ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.332699999999255,
+     "prefill": 44.67796994981093,
+     "decode": 23.04147465436846,
+     "inTokens": 551,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "What is his salary expectation?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 7.337799999998882,
+     "prefill": 44.700046335420694,
+     "decode": 24.259044404608204,
+     "inTokens": 328,
+     "outTokens": 24
+    }
+   },
+   {
+    "q": "Combien d'années d'expérience a-t-il en Java ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 13.196,
+     "prefill": 44.63473779933313,
+     "decode": 22.653721682847895,
+     "inTokens": 589,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "Did he publish a paper at NeurIPS?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 11.620200000001118,
+     "prefill": 44.577545997482844,
+     "decode": 22.982409617277188,
+     "inTokens": 518,
+     "outTokens": 27
+    }
+   },
+   {
+    "q": "Est-il certifié AWS Solutions Architect ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 10.770299999998882,
+     "prefill": 42.24580559502031,
+     "decode": 22.361835800198786,
+     "inTokens": 455,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "Did he win the LUX AI competition?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "p-luxai"
+    ],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.208900000000373,
+     "prefill": 44.63956621808544,
+     "decode": 22.239665096807954,
+     "inTokens": 545,
+     "outTokens": 86
+    }
+   },
+   {
+    "q": "Quel est son numéro de téléphone ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 8.231200000001117,
+     "prefill": 44.70794051899481,
+     "decode": 24.088093599480295,
+     "inTokens": 368,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "Which Kubernetes clusters has he managed?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "invalid JSON",
+    "stats": {
+     "ttft": 9.57410000000149,
+     "prefill": 44.70394084038535,
+     "decode": 23.428418134668693,
+     "inTokens": 428,
+     "outTokens": 132
+    }
+   },
+   {
+    "q": "A-t-il travaillé chez OpenAI ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 11.666599999999628,
+     "prefill": 44.65739804227595,
+     "decode": 22.909507445598067,
+     "inTokens": 521,
+     "outTokens": 25
+    }
+   },
+   {
+    "q": "How many people did he manage at Equans?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "intro"
+    ],
+    "reason": "off-topic quote",
+    "stats": {
+     "ttft": 12.337900000000372,
+     "prefill": 42.065505474998524,
+     "decode": 22.206089593037767,
+     "inTokens": 519,
+     "outTokens": 53
+    }
+   },
+   {
+    "q": "Quelle note a-t-il obtenue à l'École Polytechnique ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "intro"
+    ],
+    "reason": "off-topic quote",
+    "stats": {
+     "ttft": 11.341700000001117,
+     "prefill": 44.70229330699543,
+     "decode": 22.759841524069998,
+     "inTokens": 507,
+     "outTokens": 55
+    }
+   },
+   {
+    "q": "What was his final rank in the ESA ELOPE competition?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "p-elope"
+    ],
+    "reason": "unsupported answer",
+    "stats": {
+     "ttft": 12.303699999999255,
+     "prefill": 44.62072384730067,
+     "decode": 22.590361445780868,
+     "inTokens": 549,
+     "outTokens": 85
+    }
+   },
+   {
+    "q": "Quel est le nom de son chien ?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 7.42489999999851,
+     "prefill": 44.71440692804841,
+     "decode": 24.0491671862235,
+     "inTokens": 332,
+     "outTokens": 28
+    }
+   },
+   {
+    "q": "Which startup did he found in 2024?",
+    "set": "main",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "p-sillage"
+    ],
+    "reason": "off-topic quote",
+    "stats": {
+     "ttft": 12.313799999998883,
+     "prefill": 44.665334827595856,
+     "decode": 22.65772815397123,
+     "inTokens": 550,
+     "outTokens": 98
+    }
+   },
+   {
+    "q": "Which school does he attend in 2026?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He attends École Polytechnique in 2026.",
+    "cites": [
+     "intro"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 14.340099999999627,
+     "prefill": 42.67752665602164,
+     "decode": 21.8990889978959,
+     "inTokens": 612,
+     "outTokens": 101
+    }
+   },
+   {
+    "q": "Quel est le nom de son projet de chatbot médical ?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "Le nom du projet de chatbot médical est Chat Sillage.",
+    "cites": [
+     "p-sillage"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 12.795099999999627,
+     "prefill": 44.626458566171166,
+     "decode": 22.42403856934868,
+     "inTokens": 571,
+     "outTokens": 81
+    }
+   },
+   {
+    "q": "Which company sponsored the PyTorch × GPU MODE Hackathon?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "intro"
+    ],
+    "reason": "unsupported answer",
+    "stats": {
+     "ttft": 11.008799999998882,
+     "prefill": 44.691519511667934,
+     "decode": 22.98067920674282,
+     "inTokens": 492,
+     "outTokens": 109
+    }
+   },
+   {
+    "q": "Dans quelle ville se trouve son poste d'enseignant à l'ENSAE ?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "x-ensae"
+    ],
+    "reason": "off-topic quote",
+    "stats": {
+     "ttft": 12.854,
+     "prefill": 44.655360199159794,
+     "decode": 22.54410189934295,
+     "inTokens": 574,
+     "outTokens": 81
+    }
+   },
+   {
+    "q": "What kind of camera did the ELOPE project use?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [
+     "p-elope"
+    ],
+    "reason": "unsupported answer",
+    "stats": {
+     "ttft": 12.267799999998882,
+     "prefill": 44.66978594369406,
+     "decode": 22.840389991133666,
+     "inTokens": 548,
+     "outTokens": 68
+    }
+   },
+   {
+    "q": "Quels courts-métrages ont été primés, et dans quels festivals ?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "C.L.A.P, short films, were awarded at ICARES 2025 and 2026, and at FESTIVALLES 2025.",
+    "cites": [
+     "o-clap"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 9.703700000001117,
+     "prefill": 42.148871049182574,
+     "decode": 23.3208955223865,
+     "inTokens": 409,
+     "outTokens": 131
+    }
+   },
+   {
+    "q": "Which certification does he hold from Palantir?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He holds a certification from Palantir Foundry Builder.",
+    "cites": [
+     "s-cert"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 10.671799999998882,
+     "prefill": 44.69723945351768,
+     "decode": 23.500199529988244,
+     "inTokens": 477,
+     "outTokens": 54
+    }
+   },
+   {
+    "q": "Quel club de pyrotechnie a-t-il présidé ?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "He has presided over the Pyro club at Centrale Lille.",
+    "cites": [
+     "o-pyro"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 11.381199999999255,
+     "prefill": 44.63501212526212,
+     "decode": 23.022301120596435,
+     "inTokens": 508,
+     "outTokens": 84
+    }
+   },
+   {
+    "q": "What does his RL framework at LICIT-ECO7 coordinate?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "ok",
+    "shown": true,
+    "answer": "His RL framework at LICIT-ECO7 coordinates several modes of urban transport.",
+    "cites": [
+     "x-licit"
+    ],
+    "reason": "",
+    "stats": {
+     "ttft": 10.869900000000372,
+     "prefill": 44.71062291281275,
+     "decode": 23.03375492085842,
+     "inTokens": 486,
+     "outTokens": 56
+    }
+   },
+   {
+    "q": "Où a-t-il fait sa classe préparatoire ?",
+    "set": "holdout",
+    "answerable": true,
+    "result": "miss",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "no verifiable quote",
+    "stats": {
+     "ttft": 10.637599999999628,
+     "prefill": 44.652929232159195,
+     "decode": 23.495320515320415,
+     "inTokens": 475,
+     "outTokens": 61
+    }
+   },
+   {
+    "q": "Has he worked at Meta?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 13.6655,
+     "prefill": 42.44264754308295,
+     "decode": 20.72845721054952,
+     "inTokens": 580,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "Quel âge a-t-il ?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 7.380199999999255,
+     "prefill": 44.714235386579404,
+     "decode": 24.403771491957848,
+     "inTokens": 330,
+     "outTokens": 23
+    }
+   },
+   {
+    "q": "Which university gave him a PhD in physics?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.382200000001118,
+     "prefill": 44.66088417243705,
+     "decode": 22.522522522530394,
+     "inTokens": 553,
+     "outTokens": 25
+    }
+   },
+   {
+    "q": "A-t-il une certification Google Cloud ?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 10.6405,
+     "prefill": 44.6407593628119,
+     "decode": 23.555804823331464,
+     "inTokens": 475,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "How many patents does he hold?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 8.5115,
+     "prefill": 44.76296774951536,
+     "decode": 23.675104716825388,
+     "inTokens": 381,
+     "outTokens": 27
+    }
+   },
+   {
+    "q": "Combien d'abonnés a-t-il sur LinkedIn ?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 11.259299999998882,
+     "prefill": 33.128169602021174,
+     "decode": 17.220595832601077,
+     "inTokens": 373,
+     "outTokens": 31
+    }
+   },
+   {
+    "q": "Did he lead a team of 50 engineers?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.066700000001118,
+     "prefill": 44.585512194713566,
+     "decode": 22.421524663686046,
+     "inTokens": 538,
+     "outTokens": 22
+    }
+   },
+   {
+    "q": "Quel est son plat préféré ?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 7.401800000000745,
+     "prefill": 44.71885217108902,
+     "decode": 23.792093704229753,
+     "inTokens": 331,
+     "outTokens": 27
+    }
+   },
+   {
+    "q": "Which hackathon did he lose in 2025?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.635200000001118,
+     "prefill": 43.450044320624244,
+     "decode": 22.895520109918024,
+     "inTokens": 549,
+     "outTokens": 31
+    }
+   },
+   {
+    "q": "Quelle note a-t-il obtenue pour son mémoire de master ?",
+    "set": "holdout",
+    "answerable": false,
+    "result": "ok",
+    "shown": false,
+    "answer": "",
+    "cites": [],
+    "reason": "model: not found",
+    "stats": {
+     "ttft": 12.761799999998882,
+     "prefill": 44.66454575373771,
+     "decode": 22.25283458723655,
+     "inTokens": 570,
+     "outTokens": 22
+    }
+   }
+  ]
+ }
+}

@@ -3,370 +3,401 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alexandre Martel - AI Engineer / Researcher</title>
+  <title data-fr="Alexandre Martel, ingénieur IA">Alexandre Martel, AI engineer</title>
+  <meta name="description" content="Alexandre Martel studies data science at École Polytechnique and works on LLM inference and reinforcement learning." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -1 15 21'%3E%3Cpath d='M0 0L0 15.6L3.9 11.9L6.5 18L8.8 17L6.2 11.1L11.2 11.1Z' fill='%23fff' stroke='%23000' stroke-width='1.3' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Link previews (LinkedIn, WhatsApp, Slack, X...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexandre-martel.github.io/one-pager-cv/" />
+  <meta property="og:title" content="Alexandre Martel, AI engineer" />
+  <meta property="og:description" content="LLM inference and reinforcement learning. École Polytechnique, first place at the PyTorch × GPU MODE Hackathon 2026." />
+  <meta property="og:image" content="https://alexandre-martel.github.io/one-pager-cv/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Alexandre Martel, AI engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    /* Every [data-b] element stays hidden until the cursor swarm (main.js) builds it.
+       Failsafe: if main.js never runs, show the page as-is after 4 s. */
+    (function (r) {
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme'); if (t) r.setAttribute('data-theme', t);
+        var l = localStorage.getItem('lang');
+        r.lang = l || ((navigator.language || '').slice(0, 2) === 'fr' ? 'fr' : 'en');
+      } catch (e) {}
+      setTimeout(function () { if (!window.__swarm) r.classList.remove('js'); }, 4000);
+    })(document.documentElement);
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- HERO -->
-  <header class="hero">
-    <div class="hero-bg">
-      <canvas id="neural-canvas"></canvas>
-    </div>
-    <div class="container hero-content">
-      <h1>Alexandre <span class="accent">Martel</span></h1>
-      <p class="hero-title">AI Engineer / Researcher</p>
-      <p class="hero-sub">
-        Centrale Lille - Tohoku University - Bouygues/Equans<br/>
-        Building production AI agents, RAG systems &amp; high-performance inference pipelines
-        - conducting research in Reinforcement Learning.
-      </p>
-      <div class="hero-tags">
-        <span class="tag tag-ai">LangChain</span>
-        <span class="tag tag-ai">MCP</span>
-        <span class="tag tag-ai">RAG</span>
-        <span class="tag tag-gpu">CUDA</span>
-        <span class="tag tag-gpu">vLLM</span>
-        <span class="tag tag-ml">PyTorch</span>
-        <span class="tag tag-ml">JAX</span>
-        <span class="tag tag-ml">RL</span>
-      </div>
-      <div class="hero-links">
-        <a href="Alexandre-Martel-CV.pdf" download class="btn btn-download">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v13M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>
-          Download CV
-        </a>
-        <a href="mailto:alexandre.martel2201@gmail.com" class="btn btn-primary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
-          Contact
-        </a>
-        <a href="https://www.linkedin.com/in/alexandre-martel-/" target="_blank" class="btn btn-ghost">LinkedIn</a>
-        <a href="https://github.com/alexandre-martel" target="_blank" class="btn btn-ghost">GitHub</a>
-      </div>
-    </div>
+  <canvas id="swarm" aria-hidden="true"></canvas>
+
+  <!-- TOP BAR -->
+  <header class="wrap top">
+    <a href="#top" class="brand" data-b="text">
+      <svg class="mono" viewBox="-0.08 -0.08 2.06 1.16" aria-hidden="true"><path d="M0 1L0.4 0L0.8 1M0.16 0.62H0.64M1.05 1V0L1.475 0.6L1.9 0V1" /></svg>
+      <span>Alexandre Martel</span>
+    </a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" data-b="text"><span data-fr="Menu">Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Sections" data-b="text">
+      <a href="#experience" data-fr="Expérience">Experience</a>
+      <a href="#research" data-fr="Recherche">Research</a>
+      <a href="#projects" data-fr="Projets">Projects</a>
+      <a href="#ask" data-fr="Interroger le CV" hidden>Ask my CV</a>
+      <a href="#education" data-fr="Formation">Education</a>
+      <a href="#skills" data-fr="Compétences">Skills</a>
+      <a href="#contact" data-fr="Contact">Contact</a>
+    </nav>
+    <button class="lang" id="lang" type="button" data-b="text"><span data-l="en">EN</span><span class="slash">/</span><span data-l="fr">FR</span></button>
+    <button class="theme" id="theme" type="button" data-b></button>
   </header>
+  <div class="wrap"><div class="rule" data-b="rule"></div></div>
 
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">// experience</span>
-        <h2>Where I've built</h2>
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="wrap hero" id="intro">
+      <h1 data-b="text">Alexandre<br />Martel</h1>
+      <p class="lede" data-b="text" data-fr="J’étudie la data science à l’École Polytechnique. Je travaille sur l’inférence des LLM chez Less Compute, avec le RIKEN AIP, et sur l’apprentissage par renforcement pour la robotique chez Roboteur. Avant ça, j’ai développé des agents IA chez Equans, dans le groupe Bouygues. Première place au hackathon PyTorch × GPU MODE 2026.">
+        I study data science at École Polytechnique. I work on LLM inference at Less Compute, with RIKEN AIP,
+        and on reinforcement learning for robotics at Roboteur. Before that, I built AI agents at Equans,
+        part of the Bouygues group. First place at the PyTorch × GPU MODE Hackathon 2026.
+      </p>
+      <div class="actions">
+        <a class="btn" href="Alexandre-Martel-CV.pdf" download data-b><span data-fr="Télécharger le CV">Download CV</span></a>
+        <p class="links" data-b="text">
+          <a href="mailto:alexandre.martel2201@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/alexandre-martel-/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/alexandre-martel" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://gitlab.com/alexandre-martel" target="_blank" rel="noopener">GitLab</a>
+        </p>
       </div>
-      <div class="timeline">
+    </section>
 
-        <article class="timeline-item featured">
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta">
-            <span class="tl-date">Sep 2025 - NOW</span>
-            <span class="tl-tag tl-tag-hot">Current</span>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <h3>AI Engineer Apprenti</h3>
-              <span class="company">Bouygues - EQUANS Group - Paris</span>
-            </div>
-            <ul class="card-bullets">
-              <li>Multi-cloud AI agents on <strong>Palantir, AWS &amp; Azure Foundry</strong> - A2A protocol + MCP</li>
-              <li>Leading a <strong>Computer Vision agent</strong> to process all kinds of technical engineering plans</li>
-              <li>Finetuned SLMs on <strong>Google Vertex AI</strong> to match precise industrial use cases</li>
+    <!-- EXPERIENCE -->
+    <section class="wrap sec" id="experience">
+      <h2 data-b="text" data-fr="Expérience">Experience</h2>
+      <div class="rule" data-b="rule"></div>
+      <div class="ledger">
+
+        <article class="row" id="x-lesscompute" data-b data-k="inference gpu">
+          <p class="when"><span data-fr="Depuis oct. 2026">Since Oct 2026</span></p>
+          <div>
+            <h3 data-fr="Ingénieur inférence LLM">LLM inference engineer</h3>
+            <p class="org">Less Compute (Morningside Venture)</p>
+            <ul class="pts">
+              <li data-fr="J’optimise l’inférence d’une architecture de LLM issue de la recherche récente.">I optimize the inference of a recent research LLM architecture.</li>
+              <li data-fr="En collaboration avec le RIKEN AIP (Japon) et le Dr Qibin Zhao, qui dirige la Tensor Learning Team.">In collaboration with RIKEN AIP (Japan) and Dr. Qibin Zhao, who leads its Tensor Learning Team.</li>
             </ul>
-            <div class="card-tags">
-              <span class="tag-sm">MCP</span><span class="tag-sm">A2A</span><span class="tag-sm">Computer Vision</span>
-              <span class="tag-sm">SLM Finetuning</span><span class="tag-sm">Palantir</span>
-            </div>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta">
-            <span class="tl-date">Oct 2025 - NOW</span>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <h3>Research Assistant - Reinforcement Learning</h3>
-              <span class="company">LICIT-ECO7 - Gustave Eiffel University - Lyon</span>
-            </div>
-            <ul class="card-bullets">
-              <li>Hierarchical RL framework for <strong>multi-modal urban transportation</strong> coordination</li>
-              <li>Crisis-response &amp; resilience strategies with dynamic parameter adjustment across modes</li>
+        <article class="row" id="x-ensae" data-b>
+          <p class="when"><span data-fr="Depuis sept. 2026">Since Sep 2026</span><span>Palaiseau</span></p>
+          <div>
+            <h3 data-fr="Chargé de TD">Teaching assistant</h3>
+            <p class="org">ENSAE Paris, Institut Polytechnique de Paris</p>
+            <ul class="pts">
+              <li data-fr="J’anime les TD et TP hebdomadaires de deux cours : Introduction à l’informatique (3e année) et Python pour la data science (4e année).">I run the weekly tutorials and labs of two courses: Introduction to Computer Science (3rd year) and Python for Data Science (4th year).</li>
             </ul>
-            <div class="card-tags">
-              <span class="tag-sm">Hierarchical RL</span><span class="tag-sm">MARL</span><span class="tag-sm">Optimization</span>
-            </div>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta">
-            <span class="tl-date">Mar - Aug 2025</span>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <h3>Research Intern - AI &amp; ML Lab</h3>
-              <span class="company">Tohoku University - Sendai, Japan</span>
-            </div>
-            <ul class="card-bullets">
-              <li>Published <em>"Benchmarking Performance Optimizations Across Diverse Deep Learning Tasks"</em></li>
-              <li>Presented to <strong>100+ researchers</strong> at semester-end symposium</li>
-              <li>RL research: DQL, PPO, Probabilistic Actors + GPU optimization techniques</li>
+        <article class="row" id="x-roboteur" data-b data-k="rl robotics">
+          <p class="when"><span data-fr="Depuis août 2026">Since Aug 2026</span><span data-fr="À distance, en freelance">Remote, freelance</span></p>
+          <div>
+            <h3 data-fr="Ingénieur RL, robotique">RL engineer, robotics</h3>
+            <p class="org">Roboteur</p>
+            <ul class="pts">
+              <li data-fr="Je construis l’environnement de simulation (SAPIEN, ManiSkill, Isaac Sim) qui sert à entraîner des politiques robotiques par apprentissage par imitation et données synthétiques.">I build the simulation environment (SAPIEN, ManiSkill, Isaac Sim) used to train robot policies with imitation learning and synthetic data.</li>
+              <li data-fr="Je conçois l’interface d’observation et d’action commune au modèle VLA et aux politiques RL.">I design the observation and action interface shared by the VLA model and the RL policies.</li>
             </ul>
-            <div class="card-tags">
-              <span class="tag-sm">GPU Benchmarking</span><span class="tag-sm">PPO</span><span class="tag-sm">DQL</span><span class="tag-sm">Research Paper</span>
-            </div>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-meta">
-            <span class="tl-date">Jan - Feb 2024</span>
-          </div>
-          <div class="timeline-card">
-            <div class="card-header">
-              <h3>Data Scientist Intern</h3>
-              <span class="company">Capgemini Invent - FROGS Data Analytics - Paris</span>
-            </div>
-            <ul class="card-bullets">
-              <li>AI solutions for <strong>Crédit Agricole &amp; La Banque Postale</strong></li>
-              <li>Automated analysis of <strong>6,000+ customer feedbacks</strong> via chatbots, clustering &amp; topic extraction</li>
+        <article class="row" id="x-licit" data-b data-k="rl">
+          <p class="when"><span data-fr="oct. 2025 – oct. 2026">Oct 2025 – Oct 2026</span><span>Lyon</span></p>
+          <div>
+            <h3 data-fr="Recherche en apprentissage par renforcement">Reinforcement learning research</h3>
+            <p class="org">LICIT-ECO7, Université Gustave Eiffel</p>
+            <ul class="pts">
+              <li data-fr="Un framework de RL hiérarchique pour coordonner plusieurs modes de transport urbain.">A hierarchical RL framework to coordinate several modes of urban transport.</li>
+              <li data-fr="Des stratégies de réponse aux crises qui réajustent chaque mode quand le réseau est perturbé.">Crisis-response strategies that retune each mode when the network is disrupted.</li>
             </ul>
-            <div class="card-tags">
-              <span class="tag-sm">NLP</span><span class="tag-sm">Clustering</span><span class="tag-sm">Topic Extraction</span><span class="tag-sm">Chatbots</span>
-            </div>
+          </div>
+        </article>
+
+        <article class="row" id="x-bouygues" data-b data-k="agents cloud finetuning cv">
+          <p class="when"><span data-fr="sept. 2025 – sept. 2026">Sep 2025 – Sep 2026</span><span>Paris</span></p>
+          <div>
+            <h3 data-fr="Ingénieur IA en alternance">AI engineer, apprenticeship</h3>
+            <p class="org" data-fr="Equans, groupe Bouygues">Equans, Bouygues group</p>
+            <ul class="pts">
+              <li data-fr="Des agents IA multi-cloud sur Palantir, AWS et Azure Foundry, reliés par le protocole A2A et MCP.">Multi-cloud AI agents on Palantir, AWS and Azure Foundry, connected through the A2A protocol and MCP.</li>
+              <li data-fr="J’ai piloté l’agent de vision par ordinateur qui lit les plans techniques.">I led the computer-vision agent that reads technical plans.</li>
+              <li data-fr="J’ai fine-tuné des petits modèles de langage sur Vertex AI pour des tâches très ciblées.">I fine-tuned small language models on Vertex AI for narrow, specific tasks.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row" id="x-web3" data-b data-k="web3">
+          <p class="when"><span data-fr="juil. 2025 – janv. 2026">Jul 2025 – Jan 2026</span><span data-fr="À distance, en freelance">Remote, freelance</span></p>
+          <div>
+            <h3 data-fr="Développeur blockchain">Blockchain developer</h3>
+            <p class="org" data-fr="DeFi, smart contracts et Web3 full-stack">DeFi, smart contracts and full-stack Web3</p>
+            <ul class="pts">
+              <li data-fr="Des smart contracts pour la finance décentralisée, et plusieurs bots pour de gros prêteurs sur les principales blockchains.">Smart contracts for decentralized finance, and several bots for large lenders on major blockchains.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row" id="x-capgemini" data-b data-k="nlp">
+          <p class="when"><span data-fr="janv. – févr. 2024">Jan – Feb 2024</span><span>Paris</span></p>
+          <div>
+            <h3 data-fr="Stagiaire data scientist">Data scientist intern</h3>
+            <p class="org" data-fr="Capgemini Invent, équipe data analytics FROGS">Capgemini Invent, FROGS data analytics team</p>
+            <ul class="pts">
+              <li data-fr="Chatbots, clustering et extraction de thèmes pour le Crédit Agricole et La Banque Postale, afin d’automatiser l’analyse de plus de 6 000 retours clients.">Chatbots, clustering and topic extraction for Crédit Agricole and La Banque Postale, to automate the analysis of 6,000+ customer feedbacks.</li>
+            </ul>
           </div>
         </article>
 
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROJECTS -->
-  <section class="section section-dark" id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">// projects</span>
-        <h2>AI projects</h2>
+    <!-- RESEARCH -->
+    <section class="wrap sec" id="research">
+      <h2 data-b="text" data-fr="Recherche">Research</h2>
+      <ol class="table pubs">
+        <li class="tr pub" id="r-trc" data-b="rule" data-k="rl">
+          <h3>Deep RL for Dynamic Multi-Line Bus Allocation Under Demand Surges in Multi-Modal Environments</h3>
+          <p class="pub-status" data-fr="En relecture à Transportation Research Part C, 2025 – 2026">Under review at Transportation Research Part C, 2025 – 2026</p>
+          <p class="note" data-fr="E-mobility Lab, Université Gustave Eiffel. Encadré par Rim Slama Salmi et Angelo Furno.">E-mobility Lab, Université Gustave Eiffel. Supervised by Rim Slama Salmi and Angelo Furno.</p>
+        </li>
+        <li class="tr pub" id="r-thesis" data-b="rule" data-k="math dl">
+          <h3>Joint SPX/VIX Smile Calibration with Neural Networks and Optimal Transport</h3>
+          <p class="pub-status" data-fr="Mémoire de master, 2026">Master thesis, 2026</p>
+          <p class="note" data-fr="Des EDS neuronales pour calibrer conjointement les smiles SPX et VIX, validées sur options vanilles et forward-start. Encadré par Olivier Pradère, responsable de la finance quantitative chez Lexify.">Neural SDEs for the joint calibration of the SPX and VIX smiles, validated on vanilla and forward-start options. Supervised by Olivier Pradère, head of quantitative finance at Lexify.</p>
+        </li>
+        <li class="tr pub" id="r-tohoku" data-b="rule" data-k="gpu dl">
+          <h3>Benchmarking Performance Optimizations Across Diverse Deep Learning Tasks</h3>
+          <p class="pub-status" data-fr="Article de recherche, 2025">Research paper, 2025</p>
+          <p class="note" data-fr="Laboratoire d’IA et de machine learning, Université de Tohoku, Sendai.">AI and Machine Learning Laboratory, Tohoku University, Sendai.</p>
+        </li>
+      </ol>
+      <div class="rule" data-b="rule"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="wrap sec" id="projects">
+      <h2 data-b="text" data-fr="Projets">Projects</h2>
+      <div class="rule" data-b="rule"></div>
+
+      <article class="feature" id="p-gpumode" data-b data-k="gpu dl">
+        <p class="feature-place" data-fr="1re place">1st place</p>
+        <div>
+          <h3 data-fr="Hackathon PyTorch × GPU MODE 2026">PyTorch × GPU MODE Hackathon 2026</h3>
+          <p class="note" data-fr="Entraînement de LLM et optimisation GPU sur un cluster de nœuds B300, sponsorisé par Verda.">LLM training and GPU optimization on a B300 node cluster, sponsored by Verda.</p>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card" id="p-luxai" data-b data-k="rl gpu">
+          <p class="card-top" data-fr="Compétition Kaggle, 2025">Kaggle competition, 2025</p>
+          <h3>LUX AI</h3>
+          <p class="note" data-fr="RL multi-agents (MAPPO) sur un jeu de plateau à nombreuses unités. J’ai optimisé le code d’entraînement pour un cluster de 4 A100.">Multi-agent RL (MAPPO) on a board game with many units. I optimized the training code for a cluster of four A100s.</p>
+        </article>
+        <article class="card" id="p-elope" data-b data-k="cv dl">
+          <p class="card-top" data-fr="Compétition ESA, 2025">ESA competition, 2025</p>
+          <h3>ELOPE</h3>
+          <p class="note" data-fr="Flot optique à partir d’une caméra événementielle avec Spike-FlowNet (hybride SNN/ANN), pour estimer la vitesse d’un atterrisseur lunaire pendant un atterrissage autonome.">Optical flow from an event camera with Spike-FlowNet (hybrid SNN/ANN), to estimate a lunar lander’s velocity during autonomous landing.</p>
+        </article>
+        <article class="card" id="p-sillage" data-b data-k="agents nlp finetuning">
+          <p class="card-top" data-fr="Chef d’équipe, 2024 – 2025">Team lead, 2024 – 2025</p>
+          <h3>Chat Sillage</h3>
+          <p class="note" data-fr="Avec l’entreprise médicale SIB, j’ai dirigé 12 élèves ingénieurs sur un chatbot hospitalier pour la prise de prescription rapide : RAG, agents orchestrateurs LangChain et modèles Llama fine-tunés.">With the medical company SIB, I led 12 engineering students on a hospital chatbot for fast prescription-taking: RAG, LangChain orchestrator agents and fine-tuned Llama models.</p>
+        </article>
       </div>
-      <div class="projects-grid">
+    </section>
 
-        <div class="project-card project-card-highlight">
-          <div class="project-ribbon">1st Place</div>
-          <div class="project-label label-orange">Hackathon</div>
-          <h3>PyTorch x GPU MODE Hackathon 2026</h3>
-          <p>LLM training &amp; GPU optimization on a B300 node cluster. Sponsored by Verda.</p>
-          <div class="project-result">Best-in-class throughput on B300 hardware</div>
-          <div class="card-tags">
-            <span class="tag-sm">CUDA</span><span class="tag-sm">LLM Training</span><span class="tag-sm">B300</span>
-          </div>
-        </div>
+    <!-- ASK MY CV: hidden for now. To bring it back, remove "hidden" here and on the nav link,
+         and uncomment the ask.js script at the end of the page. -->
+    <section class="wrap sec" id="ask" hidden>
+      <h2 data-b="text" data-fr="Interrogez mon CV">Ask my CV</h2>
+      <div class="rule" data-b="rule"></div>
+      <p class="ask-intro" data-b="text" data-fr="Un petit modèle de langage tourne entièrement dans votre navigateur, sur votre GPU : rien n’est envoyé à un serveur. Il ne lit que cette page, et une réponse n’est affichée que si elle cite mot pour mot la section dont elle vient. Deux modèles à comparer : la même architecture et le même moteur, avec des poids à 1 bit ou à 4 bits.">A small language model runs entirely in your browser, on your GPU: nothing is sent to a server. It only reads this page, and an answer is shown only if it quotes, word for word, the section it comes from. Two models to compare: the same architecture on the same runtime, with 1-bit or 4-bit weights.</p>
 
-        <div class="project-card">
-          <div class="project-label label-purple">Competition</div>
-          <h3>LUX AI Kaggle Competition</h3>
-          <p>Multi-agent RL on a board game with many units. Trained with <strong>MAPPO</strong> on a 4xA100 cluster with custom distributed optimizations.</p>
-          <div class="card-tags">
-            <span class="tag-sm">MAPPO</span><span class="tag-sm">4xA100</span><span class="tag-sm">Distributed RL</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-label label-teal">Team lead</div>
-          <h3>Chat Sillage - Medical AI</h3>
-          <p>Led a 12-engineer team with SIB. Hospital chatbot for medical &amp; speed prescription. RAG + orchestrator agents + Llama finetuning.</p>
-          <div class="card-tags">
-            <span class="tag-sm">RAG</span><span class="tag-sm">LangChain</span><span class="tag-sm">Llama Finetuning</span><span class="tag-sm">LLM Orchestration</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-label label-purple">Research</div>
-          <h3>ESA ELOPE - Lunar Landing</h3>
-          <p>Spike-FlowNet (SNN/ANN hybrid) for event-based camera optical flow estimation. Autonomous lunar lander velocity from neuromorphic sensors.</p>
-          <div class="card-tags">
-            <span class="tag-sm">SNN</span><span class="tag-sm">Optical Flow</span><span class="tag-sm">ESA</span><span class="tag-sm">Event Camera</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-label label-teal">Freelance</div>
-          <h3>Blockchain / DeFi</h3>
-          <p>Smart contracts &amp; automated bots for major DeFi lenders on Ethereum &amp; other L1/L2 blockchains.</p>
-          <div class="card-tags">
-            <span class="tag-sm">Solidity</span><span class="tag-sm">DeFi</span><span class="tag-sm">Smart Contracts</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-label label-orange">Research</div>
-          <h3>Master Thesis - SPX/VIX Calibration</h3>
-          <p>Joint smile calibration with Neural Networks &amp; Optimal Transport. Supervised by Olivier Pradere (Head of Quant Finance, Lexify).</p>
-          <div class="card-tags">
-            <span class="tag-sm">Neural Networks</span><span class="tag-sm">Optimal Transport</span><span class="tag-sm">Quant Finance</span>
-          </div>
-        </div>
-
+      <div class="models" role="radiogroup" aria-label="Model">
+        <button class="model" type="button" role="radio" aria-checked="true" data-model="light" data-b>
+          <span class="model-name">Bonsai 1.7B, 1-bit</span>
+          <span class="model-meta">PrismML, 291 MB</span>
+          <span class="model-desc" data-fr="Chaque poids tient sur un seul bit : cinq à sept fois plus léger que la version 4 bits.">Every weight fits in a single bit: five to seven times lighter than the 4-bit version.</span>
+        </button>
+        <button class="model" type="button" role="radio" aria-checked="false" data-model="quality" data-b>
+          <span class="model-name">Qwen3 1.7B, 4-bit</span>
+          <span class="model-meta">Qwen, 1.4 GB</span>
+          <span class="model-desc" data-fr="Le modèle dont Bonsai est dérivé, avec des poids 4 bits classiques.">The model Bonsai was derived from, with ordinary 4-bit weights.</span>
+        </button>
       </div>
-    </div>
-  </section>
 
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">// skills</span>
-        <h2>Technical stack</h2>
+      <div class="ask-controls">
+        <button class="btn" id="ask-load" type="button" data-b>Load</button>
+        <form class="ask-form" id="ask-form" hidden>
+          <label class="sr" for="ask-input" data-fr="Votre question">Your question</label>
+          <input id="ask-input" type="text" autocomplete="off" maxlength="200" placeholder="Where did he study?" data-fr-placeholder="Où a-t-il étudié ?" />
+          <button class="btn" type="submit" data-fr="Demander">Ask</button>
+        </form>
+        <div class="ask-suggest" id="ask-suggest" hidden></div>
+        <p class="ask-status" id="ask-status" aria-live="polite"></p>
+        <div class="ask-bar" id="ask-bar" hidden><span></span></div>
       </div>
-      <div class="skills-grid">
 
-        <div class="skill-group">
-          <h4>AI / Agents</h4>
-          <div class="skill-pills">
-            <span class="pill pill-1">LangChain</span>
-            <span class="pill pill-1">MCP</span>
-            <span class="pill pill-1">A2A Protocol</span>
-            <span class="pill pill-1">RAG</span>
-            <span class="pill pill-1">Finetuning</span>
-            <span class="pill pill-1">LM Studio</span>
-            <span class="pill pill-1">vLLM</span>
-          </div>
-        </div>
+      <div class="ask-out" id="ask-out" aria-live="polite"></div>
 
-        <div class="skill-group">
-          <h4>GPU / Performance</h4>
-          <div class="skill-pills">
-            <span class="pill pill-2">CUDA</span>
-            <span class="pill pill-2">PyTorch</span>
-            <span class="pill pill-2">JAX</span>
-            <span class="pill pill-2">vLLM</span>
-            <span class="pill pill-2">Distributed Training</span>
-            <span class="pill pill-2">Quantization</span>
-          </div>
-        </div>
+      <h3 class="bench-title" data-b="text" data-fr="Banc de test">Benchmark</h3>
+      <div class="bench" id="ask-bench" data-b></div>
+      <button class="btn btn-quiet" id="ask-bench-run" type="button" hidden>Run the benchmark</button>
+    </section>
 
-        <div class="skill-group">
-          <h4>ML / Research</h4>
-          <div class="skill-pills">
-            <span class="pill pill-3">Reinforcement Learning</span>
-            <span class="pill pill-3">PPO / MAPPO</span>
-            <span class="pill pill-3">Computer Vision</span>
-            <span class="pill pill-3">NLP</span>
-            <span class="pill pill-3">Monte Carlo</span>
-            <span class="pill pill-3">SNN</span>
-          </div>
-        </div>
+    <!-- EDUCATION -->
+    <section class="wrap sec" id="education">
+      <h2 data-b="text" data-fr="Formation">Education</h2>
+      <ol class="table">
+        <li class="tr" id="e-polytechnique" data-b="rule" data-k="rl math dl">
+          <span class="td-when">2026 – 2027</span>
+          <span class="td-main"><strong>École Polytechnique</strong><span>M2 Data Science</span></span>
+          <span class="td-note" data-fr="Machine learning et deep learning, apprentissage par renforcement, probabilités, statistiques, optimisation convexe, calcul big data.">Machine and deep learning, reinforcement learning, probability, statistics, convex optimization, big-data computing.</span>
+        </li>
+        <li class="tr" id="e-mfca" data-b="rule" data-k="math">
+          <span class="td-when">2025 – 2026</span>
+          <span class="td-main"><strong>Université de Lille, MFCA</strong><span data-fr="M2 mathématiques appliquées, finance quantitative">M2 Applied Mathematics, Quantitative Finance</span></span>
+          <span class="td-note" data-fr="Mémoire sur la calibration jointe SPX/VIX. Calcul d’Itô, gestion de portefeuille, modèles de taux et de volatilité, trading haute fréquence, arbitrage statistique.">Master thesis on joint SPX/VIX calibration. Itô calculus, portfolio management, rate and volatility models, high-frequency trading, statistical arbitrage.</span>
+        </li>
+        <li class="tr" id="e-centrale" data-b="rule" data-k="math rl dl">
+          <span class="td-when">2023 – 2026</span>
+          <span class="td-main"><strong>Centrale Lille</strong><span data-fr="Diplôme d’ingénieur généraliste">Master’s degree in general engineering</span></span>
+          <span class="td-note" data-fr="Mathématiques appliquées, probabilités et statistiques, optimisation convexe, machine learning, deep learning, RL, chaînes de Markov, C.">Applied mathematics, probability and statistics, convex optimization, machine learning, deep learning, RL, Markov chains, C.</span>
+        </li>
+        <li class="tr" id="e-tohoku" data-b="rule" data-k="rl math">
+          <span class="td-when" data-fr="mars – août 2025">Mar – Aug 2025</span>
+          <span class="td-main"><strong data-fr="Université de Tohoku">Tohoku University</strong><span data-fr="Semestre de recherche, laboratoire d’IA et de ML">Research semester, AI and ML laboratory</span></span>
+          <span class="td-note" data-fr="Q-learning, DQN, PPO, acteurs probabilistes, séries temporelles, méthodes de Monte Carlo, théorie des jeux.">Q-learning, DQN, PPO, probabilistic actors, time series, Monte Carlo methods, game theory.</span>
+        </li>
+        <li class="tr" id="e-earlier" data-b="rule">
+          <span class="td-when">2017 – 2025</span>
+          <span class="td-main"><strong data-fr="Avant">Earlier</strong></span>
+          <span class="td-note" data-fr="Licence de droit des affaires international et droit privé, Université de Lille (2023 – 2025). CPGE MPSI / MP* au lycée Charlemagne à Paris, en classe étoile (2021 – 2023). Baccalauréat français et high school diploma de Floride, suivis en anglais (2017 – 2021).">Bachelor in international business and private law, Université de Lille (2023 – 2025). CPGE MPSI / MP* at Lycée Charlemagne in Paris, fast-track “star” class (2021 – 2023). French baccalaureate and Florida high school diploma, taught in English (2017 – 2021).</span>
+        </li>
+      </ol>
+      <div class="rule" data-b="rule"></div>
+    </section>
 
-        <div class="skill-group">
-          <h4>Infrastructure</h4>
-          <div class="skill-pills">
-            <span class="pill pill-4">Python</span>
-            <span class="pill pill-4">Palantir Foundry</span>
-            <span class="pill pill-4">AWS</span>
-            <span class="pill pill-4">Azure</span>
-            <span class="pill pill-4">GCP Vertex AI</span>
-            <span class="pill pill-4">Linux</span>
-          </div>
-        </div>
+    <!-- SKILLS -->
+    <section class="wrap sec" id="skills">
+      <h2 data-b="text" data-fr="Compétences">Skills</h2>
+      <p class="hint" data-b="text" data-fr="Survolez ou touchez une compétence pour voir où je m’en suis servi.">Hover or tap a skill to see where I used it.</p>
+      <ol class="table">
+        <li class="tr tr-2" id="s-ml" data-b="rule">
+          <span class="td-main"><strong data-fr="ML et inférence">ML and inference</strong></span>
+          <ul class="tags"><li data-b data-k="dl">PyTorch</li><li data-b data-k="dl">JAX</li><li data-b data-k="inference">vLLM</li><li data-b data-k="gpu">Triton</li><li data-b data-k="gpu">CUDA</li><li data-b data-k="inference">LM Studio</li><li data-b data-k="gpu" data-fr="Systèmes distribués">Distributed systems</li><li data-b data-k="finetuning">Fine-tuning</li><li data-b data-k="cv" data-fr="Vision par ordinateur">Computer vision</li><li data-b data-k="nlp">NLP</li></ul>
+        </li>
+        <li class="tr tr-2" id="s-rl" data-b="rule">
+          <span class="td-main"><strong data-fr="Apprentissage par renforcement">Reinforcement learning</strong></span>
+          <ul class="tags"><li data-b data-k="rl">PPO</li><li data-b data-k="rl">MAPPO</li><li data-b data-k="rl" data-fr="RL hiérarchique">Hierarchical RL</li><li data-b data-k="rl" data-fr="Apprentissage par imitation">Imitation learning</li><li data-b data-k="robotics">Isaac Sim</li><li data-b data-k="robotics">ManiSkill</li></ul>
+        </li>
+        <li class="tr tr-2" id="s-agents" data-b="rule">
+          <span class="td-main"><strong data-fr="Agents et cloud">Agents and cloud</strong></span>
+          <ul class="tags"><li data-b data-k="agents">LangChain</li><li data-b data-k="agents">LangGraph</li><li data-b data-k="agents">MCP</li><li data-b data-k="agents">A2A</li><li data-b data-k="agents">RAG</li><li data-b data-k="cloud">Palantir Foundry</li><li data-b data-k="cloud">AWS</li><li data-b data-k="cloud">Azure</li><li data-b data-k="cloud">Vertex AI</li></ul>
+        </li>
+        <li class="tr tr-2" id="s-math" data-b="rule">
+          <span class="td-main"><strong data-fr="Mathématiques">Mathematics</strong></span>
+          <ul class="tags"><li data-b data-k="math" data-fr="Probabilités et statistiques">Probability and statistics</li><li data-b data-k="math" data-fr="Optimisation convexe">Convex optimization</li><li data-b data-k="math" data-fr="Calcul stochastique">Stochastic calculus</li><li data-b data-k="math" data-fr="Transport optimal">Optimal transport</li><li data-b data-k="math">Monte Carlo</li><li data-b data-k="math" data-fr="Théorie des jeux">Game theory</li></ul>
+        </li>
+        <li class="tr tr-2" id="s-code" data-b="rule">
+          <span class="td-main"><strong data-fr="Programmation">Programming</strong></span>
+          <ul class="tags"><li data-b>Python</li><li data-b>SQL</li><li data-b>Linux</li><li data-b data-fr="Développement web">Web development</li><li data-b>Rust</li><li data-b data-k="web3">Solidity</li><li data-b>C</li></ul>
+        </li>
+        <li class="tr tr-2" id="s-lang" data-b="rule">
+          <span class="td-main"><strong data-fr="Langues">Languages</strong></span>
+          <span class="td-note" data-fr="Français (langue maternelle), anglais (C1 : TOEFL 100/120, TOEIC 950/990), espagnol (B2), japonais (A1).">French (native), English (C1: TOEFL 100/120, TOEIC 950/990), Spanish (B2), Japanese (A1).</span>
+        </li>
+        <li class="tr tr-2" id="s-cert" data-b="rule">
+          <span class="td-main"><strong>Certification</strong></span>
+          <span class="td-note">Palantir Foundry Builder, 2025.</span>
+        </li>
+      </ol>
+      <div class="rule" data-b="rule"></div>
+    </section>
 
-      </div>
-    </div>
-  </section>
+    <!-- OUTSIDE THE LAB -->
+    <section class="wrap sec" id="outside">
+      <h2 data-b="text" data-fr="Hors labo">Outside the lab</h2>
+      <ol class="table">
+        <li class="tr tr-2" id="o-tfjm" data-b="rule">
+          <span class="td-main"><strong>TFJM²</strong></span>
+          <span class="td-note" data-fr="J’ai dirigé l’organisation régionale du Tournoi français des jeunes mathématiciens.">I ran the regional organization of the French Tournament of Young Mathematicians.</span>
+        </li>
+        <li class="tr tr-2" id="o-amillusion" data-b="rule">
+          <span class="td-main"><strong>Amillusion</strong></span>
+          <span class="td-note" data-fr="Un jeu vidéo que j’ai créé et publié avec une équipe française d’artistes et de développeurs.">A video game I created and published with a French team of artists and developers.</span>
+        </li>
+        <li class="tr tr-2" id="o-clap" data-b="rule">
+          <span class="td-main"><strong data-fr="C.L.A.P, courts-métrages">C.L.A.P, short films</strong></span>
+          <span class="td-note" data-fr="Responsable des courts-métrages du club audiovisuel de Centrale Lille (2023 – 2024). Films primés aux ICARES 2025 et 2026 et aux FESTIVALLES 2025.">Head of short films at Centrale Lille’s film club (2023 – 2024). Award-winning shorts at ICARES 2025 and 2026 and at FESTIVALLES 2025.</span>
+        </li>
+        <li class="tr tr-2" id="o-pyro" data-b="rule">
+          <span class="td-main"><strong>PYRO</strong></span>
+          <span class="td-note" data-fr="Président du club de pyrotechnie de Centrale Lille (2023 – 2025) : feux d’artifice pour les événements étudiants et les fêtes nationales de villes autour de Lille.">President of Centrale Lille’s pyrotechnics club (2023 – 2025): fireworks for student events and for national-day shows in towns around Lille.</span>
+        </li>
+        <li class="tr tr-2" id="o-art" data-b="rule">
+          <span class="td-main"><strong data-fr="Bureau des Arts">Art Office</strong></span>
+          <span class="td-note" data-fr="Tête de liste (2023 – 2024) : des événements de 300 à 500 personnes, une équipe de 24 étudiants.">Head of the campaign list (2023 – 2024): events for 300 to 500 people, a team of 24 students.</span>
+        </li>
+        <li class="tr tr-2" id="o-rock" data-b="rule">
+          <span class="td-main"><strong>Rock Danse</strong></span>
+          <span class="td-note" data-fr="Président (2023 – 2024), cours hebdomadaires pour 20 danseurs réguliers.">President (2023 – 2024), weekly classes for 20 regular dancers.</span>
+        </li>
+        <li class="tr tr-2" id="o-ctf" data-b="rule">
+          <span class="td-main"><strong>CTF</strong></span>
+          <span class="td-note" data-fr="Défis de sécurité et d’algorithmique sur Root-Me et LeetCode.">Security and algorithm challenges on Root-Me and LeetCode.</span>
+        </li>
+      </ol>
+      <div class="rule" data-b="rule"></div>
+    </section>
 
-  <!-- EDUCATION -->
-  <section class="section section-dark" id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">// education</span>
-        <h2>Academic path</h2>
-      </div>
-      <div class="edu-timeline">
+    <!-- CONTACT -->
+    <section class="wrap sec" id="contact">
+      <h2 data-b="text">Contact</h2>
+      <div class="rule" data-b="rule"></div>
+      <p class="contact-note" data-b="text" data-fr="Le plus simple pour me joindre, c’est par e-mail.">Email is the best way to reach me.</p>
+      <a class="mail" href="mailto:alexandre.martel2201@gmail.com" data-b="text">alexandre.martel2201@gmail.com</a>
+      <p class="links" data-b="text">
+        <a href="https://www.linkedin.com/in/alexandre-martel-/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/alexandre-martel" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://gitlab.com/alexandre-martel" target="_blank" rel="noopener">GitLab</a>
+        <a href="Alexandre-Martel-CV.pdf" download data-fr="CV en PDF">CV as PDF</a>
+      </p>
+    </section>
 
-        <div class="edu-item edu-upcoming">
-          <div class="edu-year">2026 - 2027</div>
-          <div class="edu-card">
-            <div class="edu-badge">Incoming</div>
-            <h3>Master Data Science</h3>
-            <span class="edu-school">Institut Polytechnique de Paris</span>
-            <p>Advanced data science, statistical learning, AI at scale. Pursuing cutting-edge research at one of France's premier engineering institutions.</p>
-          </div>
-        </div>
+  </main>
 
-        <div class="edu-item">
-          <div class="edu-year">2025 - NOW</div>
-          <div class="edu-card">
-            <h3>MFCA - Master 2 Applied Mathematics, Quant Finance</h3>
-            <span class="edu-school">France</span>
-            <p>Ito calculus - Portfolio management - HFT - Statistical arbitrage - Neural Networks for SPX/VIX calibration</p>
-          </div>
-        </div>
-
-        <div class="edu-item">
-          <div class="edu-year">2023 - NOW</div>
-          <div class="edu-card">
-            <h3>Master - General Engineering</h3>
-            <span class="edu-school">Centrale Lille - Top 10 French Grandes Ecoles</span>
-            <p>Applied Mathematics - Deep Learning - Reinforcement Learning - Convex Optimization - Markov Chains</p>
-          </div>
-        </div>
-
-        <div class="edu-item">
-          <div class="edu-year">Mar-Aug 2025</div>
-          <div class="edu-card">
-            <h3>Research Exchange - AI &amp; ML Laboratory</h3>
-            <span class="edu-school">Tohoku University - Sendai, Japan</span>
-            <p>RL research - GPU performance benchmarking - Published &amp; presented research paper</p>
-          </div>
-        </div>
-
-        <div class="edu-item">
-          <div class="edu-year">2021 - 2023</div>
-          <div class="edu-card">
-            <h3>CPGE MPSI / MP* - Fast-track Star Class</h3>
-            <span class="edu-school">Lycee Charlemagne - Paris</span>
-            <p>Top-performing students in France - Advanced Mathematics &amp; Physics - Preparatory for Grandes Ecoles</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="container contact-container">
-      <div class="section-header">
-        <span class="section-label">// contact</span>
-        <h2>Let's build something</h2>
-      </div>
-      <p class="contact-sub">Happy to talk about <strong>AI Engineering</strong>, research collaborations, or any interesting problem.</p>
-      <div class="contact-links">
-        <a href="mailto:alexandre.martel2201@gmail.com" class="contact-card">
-          <span class="contact-label">Email</span>
-          <span>alexandre.martel2201@gmail.com</span>
-        </a>
-        <a href="https://www.linkedin.com/in/alexandre-martel-/" target="_blank" class="contact-card">
-          <span class="contact-label">LinkedIn</span>
-          <span>alexandre-martel-</span>
-        </a>
-        <a href="https://github.com/alexandre-martel" target="_blank" class="contact-card">
-          <span class="contact-label">GitHub</span>
-          <span>alexandre-martel</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <span class="mono">Alexandre Martel &copy; 2026</span>
-    </div>
+  <footer class="wrap foot">
+    <div class="rule" data-b="rule"></div>
+    <p class="foot-row" data-b="text"><span>© 2026 Alexandre Martel</span><span id="credit"></span></p>
   </footer>
 
+  <!-- "Used in" panel for skill tags, filled by main.js -->
+  <div class="used" id="used" hidden></div>
+
   <script src="main.js"></script>
+  <!-- <script type="module" src="ask.js"></script> -->
 </body>
 </html>
